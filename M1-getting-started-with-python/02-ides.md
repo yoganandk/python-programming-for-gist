@@ -1,7 +1,5 @@
 # IDEs
 
-<img src="https://code.visualstudio.com/assets/images/code-stable.png" alt="Visual Studio Code logo" width="60">
-
 ---
 
 ## What is an IDE?
@@ -30,6 +28,8 @@ Python comes with a basic IDE called **IDLE**. Other popular Python IDEs include
 ---
 
 ## Why VS Code?
+
+<img src="https://code.visualstudio.com/assets/branding/code-stable.png" alt="Visual Studio Code logo" width="60">
 
 - **Free** and runs on Windows, macOS, and Linux
 - Works with both **Jupyter notebooks** and **`.py` scripts**, so you use one tool for both
