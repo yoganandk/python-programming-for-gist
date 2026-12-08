@@ -1,7 +1,17 @@
-# Course Repository for GIST 413/513: Python Programming for GIST 
+# Course Repository for GIST 413/513: Python Programming for GIST
 
 ## Course Term
 [Semester] [YYYY]
+
+## Student
+**Name:** [Your name, as you would like to be addressed]  
+**Program:** [Your degree program, for example BS-GIST, MS-GIST, etc.]  
+
+### Professional Summary
+[2–3 sentences written for an employer: your GIS background or interests, the kind of geospatial work you want to do, and how Python fits into that work]
+
+### What I Want to Use Python For
+[One or more GIS tasks you would like to automate using Python]
 
 ## Instructor  
 Yoga Korgaonkar, PhD  
