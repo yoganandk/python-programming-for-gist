@@ -91,3 +91,11 @@ The selected interpreter shows in the bottom-right corner of VS Code. If it does
 | **Editor** | Where you write code |
 | **Terminal** | Command line (View → Terminal) |
 | **Status bar** | Bottom of the window; shows your selected interpreter |
+
+---
+
+## Built-in AI features
+
+VS Code includes AI features from GitHub Copilot, such as a chat panel and code suggestions. You may see prompts to sign in to Copilot. If you are not using these features yet, click the **×** to close the chat panel.
+
+Copilot's free plans have monthly usage limits, and heavy use can run out quickly. Check the current limits on GitHub before relying on it. If you have a paid Copilot subscription, or another AI service that works with VS Code, you can sign in with that account instead.
