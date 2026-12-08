@@ -14,7 +14,7 @@ Python is a **general-purpose programming language**. You can use it to analyze 
 | **Free and open source** | Anyone can install and use it |
 | **Cross-platform** | Python runs on Windows, macOS, and Linux (but ArcGIS Pro and ArcPy run only on Windows) |
 | **Interpreted** | You run code line by line or file by file, with no separate compile step |
-| **Object oriented** | Everything in Python is an object with properties and methods. You will see this with ArcPy classes in Module 3 |
+| **Object oriented** | Everything in Python is an object with properties and methods. You will see this when working with ArcPy |
 | **Large ecosystem** | Thousands of packages (such as ArcPy) add new capabilities |
 
 Learn more at [python.org](https://python.org).
