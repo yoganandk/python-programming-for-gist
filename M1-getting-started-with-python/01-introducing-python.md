@@ -4,7 +4,7 @@
 
 ---
 
-## 1. What is Python?
+## What is Python?
 
 Python is a **general-purpose programming language**. You can use it to analyze data, build websites, automate tasks, and run GIS workflows.
 
@@ -21,7 +21,7 @@ Learn more at [python.org](https://python.org).
 
 ---
 
-## 2. A short history
+## A short history
 
 | Year | Event |
 |---|---|
@@ -36,7 +36,7 @@ Older ArcMap scripts were written in **Python 2.7**. You will still find this co
 
 ---
 
-## 3. Why GIS professionals use Python
+## Why GIS professionals use Python
 
 - **Automation:** run the same workflow on 50 counties instead of clicking through it 50 times
 - **Reproducibility:** a script records exactly what you did, so you or others can run it again
